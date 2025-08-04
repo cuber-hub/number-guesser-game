@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="unnamed.webp" type="image/x-icon">
+    <title>Number game</title>
+  </head>
+  <body>
+    <h1>Guess the number between(1 and 20)</h1>
+    <h2>Your guessed it right</h2>
+     <a href="index.html"> <button class="helo" >Restart</button></a>
+    <div class="input">
+      <input
+        type="number"
+        maxlength="2"
+        oninput="this.value = this.value.slice(0, 2)"
+        id="in"
+
+      />
+    </div>
+    <div class="hello-f">
+        <button class="hello" onclick="hello()">
+      Guess  
+    </button>
+    </div>
+    <footer>Made by Ahmad</footer>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+  </body>
+</html>
